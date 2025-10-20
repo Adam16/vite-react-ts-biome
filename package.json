@@ -32,7 +32,7 @@
 		"jsdom": "^26.1.0",
 		"knip": "^5.61.3",
 		"lint-staged": "^16.1.2",
-		"playwright": "^1.54.1",
+		"playwright": "^1.55.1",
 		"react-cosmos": "^7.0.0",
 		"react-cosmos-plugin-vite": "^7.0.0",
 		"typescript": "~5.8.3",
